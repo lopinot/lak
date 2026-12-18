@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>beautyhome — манікюр у Рівному</title>
+<meta name="claude:search" content="Демо-сайт майстра манікюру beautyhome з Рівного в стилі скрапбук: крафт-папір, наліпки скотчем, поляроїди, рукописні підписи й рожеві штампи. Прайс з Google Таблиці і онлайн-запис.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Rubik:wght@400;500;700;900&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#efe6d6;--kraft:#c9a77c;--ink:#2b2420;--pol:#ff3d8b;--note:#fff8e7;--hand:Caveat,"Comic Sans MS",cursive;--type:"Courier Prime",Courier,monospace}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font:400 17px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip;background:var(--paper);
+ background-image:radial-gradient(#0000000a 1px,transparent 1.5px),radial-gradient(#ffffff40 1px,transparent 1.5px),repeating-linear-gradient(0deg,#0000 0 31px,#2b242010 31px 32px);background-size:7px 7px,11px 11px,100% 32px}
+h1,h2,h3{margin:0;font-family:Rubik,sans-serif;font-weight:900;line-height:.95}
+h2{font-size:clamp(40px,6.5vw,84px);display:inline-block;position:relative}
+.hand{font-family:var(--hand);font-weight:700}
+.type{font-family:var(--type)}
+.in{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+.band{padding:clamp(50px,7vw,100px) 0;position:relative}
+button{font:inherit;cursor:pointer;color:inherit}
+a{color:inherit}
+:focus-visible{outline:3px dashed var(--pol);outline-offset:4px}
+.note{background:var(--note);box-shadow:0 2px 0 #0001,0 12px 24px -8px #0004;position:relative}
+.tape{position:absolute;width:110px;height:30px;background:#ff9ac5aa;top:-14px;left:50%;transform:translateX(-50%) rotate(-4deg);box-shadow:0 1px 2px #0002;
+ -webkit-mask:linear-gradient(90deg,#0000 0 3px,#000 3px calc(100% - 3px),#0000 0),repeating-linear-gradient(0deg,#000 0 4px,#0008 4px 6px);mask:linear-gradient(90deg,#0000 0 3px,#000 3px calc(100% - 3px),#0000 0)}
+.tape.y{background:#f7e08aaa}.tape.g{background:#d6d6d6cc}
+.btn{display:inline-block;padding:13px 26px;min-height:48px;font:700 17px Rubik;text-decoration:none;background:var(--pol);color:#fff;border:2px solid var(--ink);border-radius:8px 14px 10px 16px;box-shadow:3px 4px 0 var(--ink);transform:rotate(-1.5deg);transition:transform .2s}
+.btn:hover{transform:rotate(1deg) scale(1.04)}
+.btn.k{background:var(--note);color:var(--ink)}
+.stamp{display:inline-block;font:700 14px var(--type);text-transform:uppercase;letter-spacing:.1em;color:var(--pol);border:3px double var(--pol);border-radius:8px;padding:6px 12px;transform:rotate(-8deg);opacity:.9}
+.scrib{position:absolute;pointer-events:none}
+.scrib path{fill:none;stroke:var(--pol);stroke-width:5;stroke-linecap:round;transition:stroke .5s}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.demo{text-align:center;font:400 13px var(--type);padding:7px 16px;background:var(--ink);color:var(--note)}
+nav{position:sticky;top:0;z-index:5;background:var(--kraft);border-bottom:2px dashed #2b242066;box-shadow:0 6px 14px -8px #0005}
+nav .in{display:flex;align-items:center;gap:16px;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
+.logo{font:700 34px/1 var(--hand);text-decoration:none;display:flex;align-items:center;gap:6px}
+.logo i{width:16px;height:16px;border-radius:50%;background:var(--pol);transition:background .5s;box-shadow:inset -3px -3px 0 #0003}
+nav ul{display:flex;gap:10px;list-style:none;margin:0 0 0 auto;padding:0;flex-wrap:wrap}
+nav ul a{display:block;text-decoration:none;font:700 15px var(--type);padding:6px 12px;background:var(--note);transform:rotate(-2deg);box-shadow:1px 2px 0 #0002}
+nav ul li:nth-child(2) a{transform:rotate(2deg)}
+nav ul a:hover{background:var(--pol);color:#fff}
+@media(max-width:680px){nav ul{order:3;width:100%;margin:0;justify-content:center}}
+</style>
+<div class="demo">✂ Демо-сайт для @beautyhomerv від Олега · ціни з Google Таблиці</div>
+<nav><div class="in">
+  <a class="logo" href="#top">beautyhome<i></i></a>
+  <ul><li><a href="#colors">кольори</a></li><li><a href="#price">прайс</a></li><li><a href="#rules">важливе</a></li></ul>
+  <a class="btn" href="#book">Записатися</a>
+</div></nav>
+
+<style>
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(54px,8.6vw,118px);letter-spacing:-.02em}
+.hero h1 .cut{display:inline-block;background:var(--ink);color:var(--note);padding:0 .12em;transform:rotate(-2deg);clip-path:polygon(0 6%,4% 0,30% 5%,60% 0,100% 4%,98% 50%,100% 96%,70% 100%,40% 95%,5% 100%,0 60%)}
+.hero h1 .pk{color:var(--pol);transition:color .5s}
+.hero .hand.lead{font-size:clamp(26px,3vw,36px);display:block;margin:20px 0 6px;transform:rotate(-1.5deg);color:var(--pol)}
+.hero p{font-size:18px;max-width:28em;margin:8px 0 26px}
+.cta{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.sw{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px;align-items:center}
+.sw button{width:44px;height:44px;border:3px solid #fff;border-radius:50% 46% 52% 44%;box-shadow:1px 2px 4px #0004;transition:transform .2s}
+.sw button[aria-pressed=true]{transform:scale(1.18) rotate(-10deg);outline:2px dashed var(--ink);outline-offset:3px}
+.sw small{font:700 24px var(--hand)}
+.pol{position:relative;height:clamp(380px,46vw,520px)}
+.ph{position:absolute;background:#fff;padding:12px 12px 52px;box-shadow:0 14px 30px -10px #0006;width:52%}
+.ph .img{aspect-ratio:1/1;overflow:hidden}
+.ph .img svg{width:100%;height:100%;display:block}
+.ph figcaption{position:absolute;left:0;right:0;bottom:12px;text-align:center;font:700 26px var(--hand)}
+.ph1{left:0;top:0;transform:rotate(-7deg)}
+.ph2{right:0;top:36%;transform:rotate(6deg);z-index:1}
+.pol .stamp{position:absolute;left:4%;bottom:0;z-index:2;font-size:16px;background:#fff8e7cc}
+@media(max-width:820px){.hero .in{grid-template-columns:1fr}}
+</style>
+<header class="band hero" id="top"><div class="in">
+  <div>
+    <span class="stamp">Рівне · р-н Автовокзалу</span>
+    <h1 style="margin-top:22px">Подбаю<br><span class="cut">про ваші</span><br><span class="pk">нігтики</span></h1>
+    <span class="hand lead">з любов'ю, стерильно і без поспіху ♡</span>
+    <p>Манікюр, покриття, нарощування і дизайни ручної роботи. Носка 3–4 тижні.</p>
+    <div class="cta"><a class="btn" href="#book">Обрати час →</a><a class="btn k" href="#price">Прайс</a></div>
+    <div class="sw" id="sw" role="group" aria-label="Колір лаку"></div>
+  </div>
+  <div class="pol">
+    <figure class="ph ph1"><div class="tape"></div><div class="img"><svg viewBox="0 0 300 300" aria-label="Малюнок руки з манікюром">
+      <rect width="300" height="300" fill="#f6d9e6"/>
+      <path d="M70 300 C70 230 80 200 95 170 L110 90 a14 14 0 0 1 28 2 L135 165 L150 70 a14 14 0 0 1 28 3 L170 165 L188 85 a14 14 0 0 1 27 6 L200 175 L222 120 a13 13 0 0 1 25 8 L220 230 C210 270 200 290 200 300z" fill="#f3c9a8" stroke="#2b2420" stroke-width="3"/>
+      <g fill="var(--pol)" stroke="#2b2420" stroke-width="2.5" style="transition:fill .5s"><rect x="108" y="78" width="26" height="30" rx="12"/><rect x="149" y="58" width="26" height="30" rx="12"/><rect x="187" y="74" width="25" height="30" rx="12"/><rect x="222" y="110" width="22" height="26" rx="10"/></g>
+      <g fill="#fff" opacity=".7"><rect x="114" y="84" width="5" height="12" rx="2"/><rect x="155" y="64" width="5" height="12" rx="2"/><rect x="193" y="80" width="5" height="12" rx="2"/></g>
+    </svg></div><figcaption>свіженький ✓</figcaption></figure>
+    <figure class="ph ph2"><div class="tape y"></div><div class="img"><svg viewBox="0 0 300 300" aria-label="Малюнок флакона лаку">
+      <rect width="300" height="300" fill="#e9e2f5"/>
+      <g stroke="#2b2420" stroke-width="3"><rect x="122" y="50" width="56" height="90" rx="8" fill="#2b2420"/><rect x="108" y="134" width="84" height="18" rx="5" fill="#fff"/>
+      <path d="M90 152 h120 a18 18 0 0 1 18 18 v80 a22 22 0 0 1 -22 22 h-112 a22 22 0 0 1 -22 -22 v-80 a18 18 0 0 1 18 -18z" fill="var(--pol)" style="transition:fill .5s"/></g>
+      <path d="M86 176 h14 v76" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".7"/>
+      <text x="150" y="225" text-anchor="middle" font-family="Caveat" font-weight="700" font-size="44" fill="#fff">BH</text>
+    </svg></div><figcaption>мій улюблений</figcaption></figure>
+    <span class="stamp">−10% перший візит</span>
+  </div>
+</div></header>
+
+<style>
+.colors .chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(150px,42vw),1fr));gap:26px 20px;margin-top:40px}
+.chip{background:#fff;border:0;padding:10px 10px 14px;text-align:center;box-shadow:0 8px 18px -8px #0006;position:relative;transition:transform .2s}
+.chip:nth-child(odd){transform:rotate(-3deg)}.chip:nth-child(even){transform:rotate(2.5deg)}
+.chip:hover{transform:rotate(0) scale(1.05);z-index:1}
+.chip::before{content:"";position:absolute;top:-10px;left:50%;width:60px;height:20px;transform:translateX(-50%) rotate(-3deg);background:#ff9ac599}
+.chip:nth-child(3n)::before{background:#f7e08a99}
+.chip i{display:block;aspect-ratio:1/1;border-radius:2px}
+.chip b{display:block;font:700 26px/1 var(--hand);margin-top:8px}.chip span{font:400 12px var(--type);opacity:.7}
+.colors .hand.side{font-size:28px;display:block;max-width:22em;transform:rotate(-1deg);margin-top:10px}
+</style>
+<section class="band colors" id="colors"><div class="in">
+  <h2>Кольори <span class="hand" style="font-size:.6em;color:var(--pol)">& дизайни</span></h2>
+  <span class="hand side">тицніть на колір — і лак на фото перефарбується ↗</span>
+  <div class="chips" id="chips"></div>
+</div></section>
+
+<style>
+.price .sheet{max-width:820px;margin:0 auto;padding:clamp(26px,4vw,50px) clamp(20px,4vw,50px);transform:rotate(-.6deg);
+ background:var(--note) repeating-linear-gradient(0deg,#0000 0 35px,#7fb0e055 35px 36px);border-left:3px double #ff3d8b88}
+.price .sheet::after{content:"";position:absolute;inset:auto 0 -10px 0;height:12px;background:radial-gradient(circle at 6px 0,#0000 6px,var(--note) 6.5px) 0 0/12px 12px repeat-x}
+.price h2{display:block}
+#pnote{font:400 14px var(--type);margin:8px 0 22px;opacity:.75}
+.pr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 18px;padding:12px 0;align-items:baseline}
+.pr h3{font:700 clamp(28px,3.2vw,36px)/1 var(--hand)}
+.pr p{margin:0;font:400 13px var(--type);opacity:.7;grid-column:1}
+.pr b{grid-row:1/3;grid-column:2;font:900 clamp(22px,2.6vw,30px) Rubik;white-space:nowrap;position:relative;padding:0 8px}
+.pr b::after{content:"";position:absolute;inset:-8px -10px;border:2.5px solid var(--pol);border-radius:50% 45% 55% 40%;transform:rotate(-6deg);transition:border-color .5s}
+.pr .bar{grid-column:1/-1;height:8px;margin-top:6px;background:#2b242014;border-radius:4px}
+.pr .bar i{display:block;height:100%;border-radius:4px;background:repeating-linear-gradient(-45deg,var(--pol) 0 6px,#ff8fbe 6px 12px)}
+</style>
+<section class="band price" id="price"><div class="in">
+  <div class="sheet note"><div class="tape g"></div>
+    <h2>Прайс <span class="hand" style="font-size:.55em;color:var(--pol)">(ціни чесні)</span></h2>
+    <p id="pnote">Смужка показує, скільки триває процедура.</p>
+    <div class="plist" id="plist"></div>
+  </div>
+</div></section>
+
+<style>
+.rules ul{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:30px 22px}
+.rules li{padding:30px 22px 24px;font-size:16px}
+.rules li:nth-child(1){background:#fff2a8;transform:rotate(-2deg)}.rules li:nth-child(2){background:#ffd0e4;transform:rotate(1.5deg)}
+.rules li:nth-child(3){background:#d8f0ff;transform:rotate(-1deg)}.rules li:nth-child(4){background:#e5f7d3;transform:rotate(2deg)}
+.rules li b{display:block;font:700 32px/1 var(--hand);margin-bottom:6px}
+.rules li em{position:absolute;top:10px;right:14px;font:700 15px var(--type);font-style:normal;opacity:.5}
+</style>
+<section class="band rules" id="rules"><div class="in">
+  <h2>Важливе</h2>
+  <ul>
+    <li class="note"><em>№1</em><b>Запис</b>Онлайн тут на сайті або в Direct @beautyhomerv.</li>
+    <li class="note"><em>№2</em><b>Запізнення</b>Більше ніж на 15 хвилин? Напишіть, підберемо інший час.</li>
+    <li class="note"><em>№3</em><b>Носка</b>Покриття тримається 3–4 тижні. Сколеться в перші дні — виправлю.</li>
+    <li class="note"><em>№4</em><b>Стерильність</b>Повна обробка інструментів, одноразові пилки.</li>
+  </ul>
+</div></section>
+
+<style>
+.book{background:var(--kraft);background-image:radial-gradient(#0000001a 1px,transparent 1.5px);background-size:6px 6px;border-top:2px dashed #2b242066}
+.bk{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;margin-top:36px}
+.panel{padding:clamp(22px,3vw,32px)}
+.panel:first-child{transform:rotate(-.8deg)}.panel+.panel{transform:rotate(.8deg)}
+.panel h3{font:700 30px/1 var(--hand);margin:0 0 10px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.row button{border:2px solid var(--ink);background:#fff;border-radius:10px 6px 12px 8px;padding:9px 14px;min-height:46px;font-weight:500;transition:transform .15s}
+.row button:hover:not(:disabled){transform:rotate(-2deg)}
+.row button[aria-pressed=true]{background:var(--pol);color:#fff;box-shadow:2px 3px 0 var(--ink)}
+.row button:disabled{opacity:.3;text-decoration:line-through;cursor:not-allowed}
+.day b{display:block;font:900 20px Rubik}.day span{font:400 12px var(--type)}
+.sum dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 14px;margin:0 0 18px}
+.sum dt{font:400 14px var(--type);opacity:.65}.sum dd{margin:0;font-weight:700}
+.sum input{width:100%;font:700 26px var(--hand);padding:6px 2px;border:0;border-bottom:2px dashed var(--ink);background:transparent;color:var(--ink);margin-bottom:14px;border-radius:0}
+.sum .btn{width:100%;text-align:center;transform:none}
+.done{margin-top:16px;padding:14px;background:#fff2a8;transform:rotate(-1deg);font:700 22px/1.2 var(--hand);box-shadow:0 6px 12px -6px #0005}
+@media(max-width:820px){.bk{grid-template-columns:1fr}}
+</style>
+<section class="band book" id="book"><div class="in">
+  <h2>Записатися <span class="hand" style="font-size:.55em;color:#fff">онлайн</span></h2>
+  <div class="bk">
+    <div class="panel note"><div class="tape"></div>
+      <h3>Послуга</h3><div class="row" id="svc"></div>
+      <h3>День</h3><div class="row" id="days"></div>
+      <h3>Час</h3><div class="row" id="times"></div>
+    </div>
+    <form class="panel note sum" id="bf"><div class="tape y"></div>
+      <h3>Ваш запис</h3>
+      <dl><dt>Послуга</dt><dd id="s1">не обрано</dd><dt>Коли</dt><dd id="s2">не обрано</dd><dt>Вартість</dt><dd id="s3">не обрано</dd></dl>
+      <input id="bn" required placeholder="Ваше ім'я" autocomplete="name">
+      <input id="bp" required placeholder="Телефон" type="tel" autocomplete="tel">
+      <button class="btn" type="submit">Підтвердити запис ♡</button>
+      <div id="bres" aria-live="polite"></div>
+    </form>
+  </div>
+</div></section>
+
+<style>
+footer{background:var(--ink);color:var(--note);padding:40px 0}
+footer .in{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer .logo{font-size:44px}
+footer p{margin:2px 0;font:400 14px var(--type)}
+footer a{color:#ff9ac5}
+</style>
+<footer><div class="in">
+  <div><div class="logo">beautyhome<i></i></div><p>манікюр · нігті · дизайни</p></div>
+  <div><p>📍 Рівне, район Автовокзалу</p><p><a href="https://www.instagram.com/beautyhomerv/">Instagram @beautyhomerv</a></p></div>
+  <p>сайт: Олег, веб-дизайнер ✂</p>
+</div></footer>
+
+<script>
+
+
+
+
+{
+const cols=[['Рожевий неон','#ff4fa3','Фірмовий'],['Ніжно-рожевий','#ffc4e1','Ніжний'],['Фуксія','#d6006f','Яскравий'],['Молоко','#f1e9df','Мінімалізм'],['Пудровий','#e8a7a7','Нюд'],['Хром','#c9ccd3','Тренд'],['Чорний графіт','#1b1b1f','Графіка'],['Вишневий','#c4123a','Класика']];
+const root=document.documentElement;let pick=0;
+const setC=i=>{pick=i;root.style.setProperty('--pol',cols[i][1]);document.getElementById('sw').innerHTML=cols.slice(0,6).map((c,j)=>`<button style="background:${c[1]}" aria-label="${c[0]}" aria-pressed="${j===i}" data-i="${j}"></button>`).join('')+`<small>${cols[i][0]}</small>`};
+setC(0);
+document.getElementById('sw').addEventListener('click',e=>{const i=e.target.dataset.i;if(i!==undefined)setC(+i)});
+document.getElementById('chips').innerHTML=cols.map((c,i)=>`<button class="chip" data-i="${i}"><i style="background:${c[1]}"></i><b>${c[0]}</b><span>${c[2]}</span></button>`).join('');
+document.getElementById('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){setC(+b.dataset.i);document.getElementById('top').scrollIntoView({behavior:'smooth'})}});
+let svc=[['Манікюр з покриттям','Апаратний, гель-лак, вирівнювання',450,90],['Нарощування','Гель, будь-яка форма і довжина',750,150],['Корекція нарощених','Корекція форми й покриття',600,120],['Педикюр','З покриттям',550,90],['Дизайн','Графіка, втирка, стрази, за 1 ніготь',20,10],['Зняття покриття','Без пошкодження нігтя',100,20]];
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const drawPrices=()=>{const mx=Math.max(...svc.map(s=>s[3]),60);document.getElementById('plist').innerHTML=svc.map(s=>`<div class="pr"><h3>${esc(s[0])}</h3><b>${esc(s[2])} грн</b><p>${esc(s[1])}${s[3]?' · '+s[3]+' хв':''}</p><div class="bar"><i style="width:${s[3]/mx*100}%"></i></div></div>`).join('')};
+drawPrices();
+const st={s:null,d:null,t:null};
+const wd=['Нд','Пн','Вт','Ср','Чт','Пт','Сб'],mn=['січ','лют','бер','кві','тра','чер','лип','сер','вер','жов','лис','гру'];
+const days=[...Array(6)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()+i);return d});
+const times=['10:00','11:30','13:00','14:30','16:00','17:30','19:00'];
+const busy=(d,t)=>((d+t*3)%4)===1;
+const sv=document.getElementById('svc'),dy=document.getElementById('days'),tm=document.getElementById('times');
+const render=()=>{
+ sv.innerHTML=svc.map((s,i)=>`<button type="button" data-i="${i}" aria-pressed="${st.s===i}">${s[0]}</button>`).join('');
+ dy.innerHTML=days.map((d,i)=>`<button type="button" class="day" data-i="${i}" aria-pressed="${st.d===i}"><b>${d.getDate()}</b><span>${i===0?'Сьогодні':wd[d.getDay()]+', '+mn[d.getMonth()]}</span></button>`).join('');
+ tm.innerHTML=times.map((t,i)=>`<button type="button" data-i="${i}" aria-pressed="${st.t===i}" ${st.d===null||busy(st.d,i)?'disabled':''}>${t}</button>`).join('');
+ const S=st.s===null?null:svc[st.s];
+ document.getElementById('s1').textContent=S?S[0]:'не обрано';
+ document.getElementById('s2').textContent=st.d!==null&&st.t!==null?`${days[st.d].getDate()} ${mn[days[st.d].getMonth()]}, ${times[st.t]}`:'не обрано';
+ document.getElementById('s3').textContent=S?S[2]+' грн':'не обрано'};
+sv.addEventListener('click',e=>{const i=e.target.closest('button')?.dataset.i;if(i!==undefined){st.s=+i;render()}});
+dy.addEventListener('click',e=>{const i=e.target.closest('button')?.dataset.i;if(i!==undefined){st.d=+i;st.t=null;render()}});
+tm.addEventListener('click',e=>{const b=e.target.closest('button');if(b&&!b.disabled){st.t=+b.dataset.i;render()}});
+st.s=0;st.d=1;render();
+// Ціни підтягуються з Google Таблиці. Змінили ціну в таблиці, і за кілька хвилин вона з'явиться тут.
+const SHEET='https://docs.google.com/spreadsheets/d/e/2PACX-1vS5dloFASP9YuEGd9GUsH-ugjABhKdFowsW5RgU__CtAJOvTBOU8tRmGjKGpTjBuyL24FxYi9WQIVbm/pub?output=csv';
+const csv=t=>{const rows=[];let r=[],f='',q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=false}else f+=c}else if(c=='"')q=true;else if(c==','){r.push(f);f=''}else if(c=='\n'||c=='\r'){if(c=='\r'&&t[i+1]=='\n')i++;r.push(f);rows.push(r);r=[];f=''}else f+=c}if(f||r.length){r.push(f);rows.push(r)}return rows};
+fetch(SHEET+'&t='+Date.now()).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const rows=csv(t).slice(1).filter(r=>r[0]&&r[0].trim());const n=x=>parseInt(String(x).replace(/[^0-9]/g,''))||0;const data=rows.map(r=>[r[0].trim(),(r[1]||'').trim(),n(r[2]),n(r[3])]);if(data.length){svc=data;if(st.s>=svc.length)st.s=0;drawPrices();render();const note=document.getElementById('pnote');if(note)note.textContent='Ціни актуальні. Смужка показує, скільки триває процедура.'}}).catch(()=>{});
+document.getElementById('bf').addEventListener('submit',e=>{e.preventDefault();const r=document.getElementById('bres');r.innerHTML='';const o=document.createElement('div');o.className='done';
+ o.textContent=st.t===null?'Оберіть, будь ласка, вільний час.':`Готово, ${document.getElementById('bn').value}! Це демо-сайт, тож запис нікуди не надсилається. На справжньому сайті запис одразу прийде вам у Telegram або Instagram.`;r.append(o)});
+}
+</script>
+</body>
+</html>

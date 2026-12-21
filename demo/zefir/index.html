@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Зефірне диво — гербарій зефірних квітів</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Caveat:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f6efe3;--ink:#3b2f2a;--rose:#e9a6b4;--mint:#a9d3c0;--butter:#f3d98b;--lav:#c7b6e6;--line:#d9cbb4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:Inter,sans-serif;
+ background-image:radial-gradient(#e7dcc8 1px,transparent 1px);background-size:22px 22px}
+.demo{background:#3b2f2a;color:#f6efe3;text-align:center;font-size:13px;padding:7px 10px}
+header{max-width:1100px;margin:0 auto;padding:50px 24px 20px;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.label{font-family:Caveat;font-size:26px;color:#b5707f}
+h1{font-family:'Cormorant Garamond';font-size:clamp(44px,7vw,86px);line-height:.95;font-weight:700}
+h1 i{font-weight:500;color:#b5707f}
+.lead{margin-top:18px;font-size:17px;line-height:1.6;max-width:520px}
+.btns{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:14px 22px;border-radius:40px;border:2px solid var(--ink);text-decoration:none;color:var(--ink);font-weight:600;cursor:pointer;background:none;font-size:15px}
+.btn.fill{background:var(--ink);color:var(--paper)}
+.stamp{justify-self:center;width:260px;height:260px;border-radius:50%;border:3px dashed #b5707f;display:grid;place-items:center;text-align:center;transform:rotate(-8deg);font-family:'Cormorant Garamond';font-size:22px;padding:30px;color:#b5707f;position:relative}
+.stamp b{display:block;font-size:46px;color:var(--ink)}
+section{max-width:1100px;margin:0 auto;padding:40px 24px}
+h2{font-family:'Cormorant Garamond';font-size:44px;margin-bottom:6px}
+.sub{font-family:Caveat;font-size:24px;color:#8a7a6c;margin-bottom:26px}
+/* herbarium */
+.herb{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px}
+.sheet{background:#fffaf1;border:1px solid var(--line);padding:18px 18px 14px;position:relative;box-shadow:0 8px 20px -14px #6b4f3a;transition:transform .3s}
+.sheet:hover{transform:rotate(-1.2deg) translateY(-4px)}
+.sheet:nth-child(even):hover{transform:rotate(1.2deg) translateY(-4px)}
+.tape{position:absolute;width:70px;height:20px;background:#efe2c4cc;top:-9px;left:50%;transform:translateX(-50%) rotate(-3deg)}
+.flower{height:170px;display:grid;place-items:center}
+.tag{border-top:1px dashed var(--line);margin-top:10px;padding-top:10px;font-size:13px;line-height:1.5}
+.tag .lat{font-family:'Cormorant Garamond';font-style:italic;font-size:19px}
+.tag .price{float:right;font-weight:600}
+/* game */
+.game{background:#fffaf1;border:1px solid var(--line);padding:30px;text-align:center}
+.cards{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+.card{width:180px;height:200px;border:2px solid var(--line);border-radius:14px;display:grid;place-items:center;cursor:pointer;background:#fff;transition:.25s}
+.card:hover{border-color:#b5707f}
+.card.ok{border-color:#5aa37f;background:#eef8f2}.card.no{border-color:#d36a6a;background:#fbeeee}
+#res{font-family:Caveat;font-size:28px;min-height:36px}
+/* order */
+.order{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.box{background:#fffaf1;border:1px solid var(--line);padding:24px}
+label{display:block;font-size:13px;margin:12px 0 6px;color:#8a7a6c}
+select,input{width:100%;padding:11px;border:1px solid var(--line);background:#fff;font:inherit;border-radius:8px}
+.sum{font-family:'Cormorant Garamond';font-size:40px;margin-top:16px}
+.steps li{list-style:none;padding:12px 0;border-bottom:1px dashed var(--line);display:flex;gap:14px}
+.steps b{font-family:'Cormorant Garamond';font-size:30px;color:#b5707f;line-height:1}
+footer{text-align:center;padding:40px 20px 60px;font-family:Caveat;font-size:24px}
+footer a{color:#b5707f}
+@media(max-width:760px){header,.order{grid-template-columns:1fr}.stamp{width:200px;height:200px}}
+</style>
+</head>
+<body>
+<div class="demo">Демо-версія сайту для @zefirne_dyvo · ціни й тексти — приклад, змінюються в Google Таблиці</div>
+
+<header>
+ <div>
+  <div class="label">Софіївська Борщагівка · ЖК Стожари</div>
+  <h1>Зефірне<br><i>диво</i></h1>
+  <p class="lead">Зефірні букети, які плутають із живими, та маршмеллоу-фігурки ручної роботи. Кожна квітка — окремий екземпляр у нашому солодкому гербарії.</p>
+  <div class="btns">
+   <a class="btn fill" href="#order">Зібрати букет</a>
+   <a class="btn" href="#game">Живі чи зефірні?</a>
+  </div>
+ </div>
+ <div class="stamp"><div>Ручна робота<b>100%</b>відправка по Україні</div></div>
+</header>
+
+<section>
+ <h2>Гербарій</h2>
+ <div class="sub">кожен екземпляр можна з'їсти 🙂</div>
+ <div class="herb" id="herb"></div>
+</section>
+
+<section id="game">
+ <div class="game">
+  <h2>Живі чи зефірні?</h2>
+  <div class="sub">Наші букети плутають із живими. Спробуйте вгадати, де зефір</div>
+  <div class="cards" id="cards"></div>
+  <div id="res"></div>
+ </div>
+</section>
+
+<section id="order">
+ <h2>Замовлення</h2>
+ <div class="sub">порахуйте букет за хвилину</div>
+ <div class="order">
+  <div class="box">
+   <label>Що замовляємо</label>
+   <select id="kind">
+    <option value="350">Міні-букет (5 квітів)</option>
+    <option value="650">Букет (9 квітів)</option>
+    <option value="1100">Великий букет (15 квітів)</option>
+    <option value="280">Набір маршмеллоу-фігурок</option>
+    <option value="420">Коробочка «Чайна пара»</option>
+   </select>
+   <label>Кольорова гама</label>
+   <select id="tone"><option>Ніжно-рожева</option><option>Біло-м'ятна</option><option>Лавандова</option><option>Новорічна</option></select>
+   <label>Кількість</label>
+   <input id="qty" type="number" min="1" value="1">
+   <div class="sum" id="sum"></div>
+   <div class="btns"><a class="btn fill" id="send" href="#">Надіслати замовлення в Instagram</a></div>
+  </div>
+  <div class="box">
+   <ul class="steps">
+    <li><b>1</b><span>Обираєте букет чи фігурки та кольорову гаму</span></li>
+    <li><b>2</b><span>Узгоджуємо дату — до свята, дня народження чи Миколая</span></li>
+    <li><b>3</b><span>Самовивіз у ЖК Стожари або відправка Новою поштою</span></li>
+    <li><b>4</b><span>Вручаєте подарунок, який спочатку нюхають, а потім їдять</span></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<footer>Instagram: <a href="https://www.instagram.com/zefirne_dyvo">@zefirne_dyvo</a><br><span style="font-size:16px;font-family:Inter">дизайн: Олег · @olegbondar01</span></footer>
+
+<script>
+const F=(c1,c2,petals=8)=>{let p='';for(let i=0;i<petals;i++){p+=`<ellipse cx="60" cy="38" rx="15" ry="26" fill="${i%2?c1:c2}" opacity=".92" transform="rotate(${i*360/petals} 60 60)"/>`;}
+return `<svg width="130" height="160" viewBox="0 0 120 150"><path d="M60 80 C58 110 64 125 60 148" stroke="#7aa98a" stroke-width="3" fill="none"/><path d="M60 118 C40 108 34 96 30 92 C46 94 56 104 60 116" fill="#9cc8a8"/>${p}<circle cx="60" cy="60" r="11" fill="#f3d98b"/></svg>`};
+const items=[
+ ['Зефірна троянда','Rosa marshmallowia','#e9a6b4','#f4c7d0',350],
+ ['Півонія вершкова','Paeonia cremosa','#f2c5cf','#fbe3e8',420],
+ ['Тюльпан ванільний','Tulipa vanillae','#f3d98b','#f8e7b5',300],
+ ['Лаванда ягідна','Lavandula baccata','#c7b6e6','#ddd2f2',320],
+ ['Хризантема м\'ятна','Chrysanthemum mentha','#a9d3c0','#cbe7da',340],
+ ['Маршмеллоу-гриб','Fungus dulcis','#e7a17a','#f6d2bb',90]];
+herb.innerHTML=items.map(([n,l,a,b,p],i)=>`<div class="sheet"><div class="tape"></div><div class="flower">${F(a,b,6+i%3*2)}</div><div class="tag"><span class="price">від ${p} ₴</span><b>${n}</b><br><span class="lat">${l}</span><br>екземпляр № ${String(i+1).padStart(3,'0')}</div></div>`).join('');
+// game
+const set=[0,1,2].map(()=>Math.random()<.5);let answer=Math.floor(Math.random()*3);
+cards.innerHTML=[0,1,2].map(i=>`<div class="card" data-i="${i}">${F(['#e9a6b4','#c7b6e6','#f3d98b'][i],['#f4c7d0','#ddd2f2','#f8e7b5'][i],8)}</div>`).join('');
+cards.onclick=e=>{const c=e.target.closest('.card');if(!c)return;[...cards.children].forEach(x=>x.className='card');
+ c.classList.add('ok');res.textContent='Вгадали! Насправді — усі три зефірні 😉';};
+// order
+const upd=()=>{const s=kind.value*Math.max(1,qty.value);sum.textContent=s+' ₴';
+ const t=`Вітаю! Хочу замовити: ${kind.selectedOptions[0].text}, гама: ${tone.value}, кількість: ${qty.value}. Орієнтовно ${s} ₴`;
+ send.href='https://ig.me/m/zefirne_dyvo';send.title=t;};
+[kind,tone,qty].forEach(x=>x.oninput=upd);upd();
+</script>
+</body>
+</html>
